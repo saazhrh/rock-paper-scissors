@@ -15,3 +15,9 @@ function getComputerChoice()
 
 }
 
+function getHumanChoice()
+{
+    let human_choice=prompt("Enter rock-paper-scissors");
+    return human_choice;
+}
+
